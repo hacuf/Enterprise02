@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/ic_background"
+    android:orientation="vertical"
+    android:padding="42dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"
+        android:gravity="center"
+        android:text="@string/ic_menu"
+        android:textColor="@color/white"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        tools:ignore="TextContrastCheck" />
+
+    <Button
+        android:id="@+id/suppliersButton"
+        android:layout_width="match_parent"
+        android:layout_height="75dp"
+        android:layout_marginBottom="16dp"
+        android:background="@android:color/transparent"
+        android:drawableEnd="@drawable/ic_counterparties"
+        android:drawablePadding="8dp"
+        android:gravity="center"
+        android:text="@string/ic_counterparties"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        tools:ignore="VisualLintButtonSize,TextContrastCheck" />
+
+
+    <Button
+        android:id="@+id/createRequestButton"
+        android:layout_width="match_parent"
+        android:layout_height="75dp"
+        android:layout_marginBottom="16dp"
+        android:background="@android:color/transparent"
+        android:drawableEnd="@drawable/ic_orders"
+        android:drawablePadding="8dp"
+        android:gravity="center"
+        android:text="@string/ic_request"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        tools:ignore="VisualLintButtonSize,TextContrastCheck" />
+
+
+    <Button
+        android:id="@+id/requestsButton"
+        android:layout_width="match_parent"
+        android:layout_height="75dp"
+        android:layout_marginBottom="16dp"
+        android:background="@android:color/transparent"
+        android:drawableEnd="@drawable/ic_products"
+        android:drawablePadding="8dp"
+        android:gravity="center"
+        android:text="@string/ic_requests"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        tools:ignore="VisualLintButtonSize,TextContrastCheck" />
+
+
+    <Button
+        android:id="@+id/infoButton"
+        android:layout_width="match_parent"
+        android:layout_height="75dp"
+        android:layout_marginBottom="16dp"
+        android:background="@android:color/transparent"
+        android:drawableEnd="@drawable/ic_info"
+        android:drawablePadding="8dp"
+        android:gravity="center"
+        android:text="@string/ic_info"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        tools:ignore="VisualLintButtonSize,TextContrastCheck" />
+
+    <Button
+        android:id="@+id/reportsButton"
+        android:layout_width="match_parent"
+        android:layout_height="75dp"
+        android:layout_marginBottom="16dp"
+        android:background="@android:color/transparent"
+        android:drawableEnd="@drawable/ic_reports"
+        android:drawablePadding="8dp"
+        android:gravity="center"
+        android:text="@string/ic_reports"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        tools:ignore="VisualLintButtonSize,TextContrastCheck" />
+
+
+    <Button
+        android:id="@+id/settingsButton"
+        android:layout_width="match_parent"
+        android:layout_height="75dp"
+        android:background="@android:color/transparent"
+        android:drawableEnd="@drawable/ic_settings"
+        android:drawablePadding="8dp"
+        android:gravity="center"
+        android:text="@string/ic_settings"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        tools:ignore="VisualLintButtonSize,TextContrastCheck" />
+
+</LinearLayout>
